@@ -1,4 +1,3 @@
-![/install-fiber-internet](https://www.internetgainer.com/install-fiber-internet/)
 If you’re considering [upgrading to fiber internet,](https://www.internetgainer.com/fiber-internet-vs-wifi/) one of the first questions you’ll likely ask is, “How long will the installation process take?” The answer can vary depending on your location, the provider, and other factors, but typically, fiber internet installation can range from a few days to two weeks. Understanding the process step-by-step will help set expectations and ensure you’re well-prepared.
 
 ### 1. Scheduling Your Fiber Internet Installation (1-5 Days)
